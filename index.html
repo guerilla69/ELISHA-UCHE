@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio — Creative Director &amp; Filmmaker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle cinematic film grain overlay -->
+  <div class="film-grain" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-name" id="siteName"></a>
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#work">WORK</a>
+        <a href="#about">ABOUT</a>
+        <a href="#services">SERVICES</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-media" id="heroMedia" aria-hidden="true">
+        <div class="hero-fallback-bg"></div>
+        <div class="hero-frame-graphic"></div>
+        <div class="hero-vignette"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-top">
+          <p class="eyebrow" id="heroEyebrow"></p>
+          <h1 class="display-title hero-title" id="heroTitle"></h1>
+        </div>
+
+        <div class="hero-bottom">
+          <p class="hero-bio" id="heroBio"></p>
+          <div class="hero-actions" id="heroActions"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work / Selected Projects Section -->
+    <section class="section work-section" id="work">
+      <div class="container">
+        <div class="work-header">
+          <div class="work-header-left">
+            <p class="eyebrow" id="workEyebrow"></p>
+            <h2 class="display-title section-title" id="workTitle"></h2>
+          </div>
+          <nav class="work-category-nav" id="workCategoryNav" aria-label="Work categories"></nav>
+        </div>
+
+        <div id="workCategories"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-left">
+          <p class="eyebrow" id="aboutEyebrow"></p>
+          <h2 class="display-title section-title" id="aboutTitle"></h2>
+          <p class="about-bio" id="aboutBio"></p>
+        </div>
+
+        <div class="about-right">
+          <div class="portrait-frame" id="portraitFrame"></div>
+          <div class="training-block">
+            <p class="micro-label" id="trainingLabel"></p>
+            <div class="training-list" id="trainingList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="services-header">
+          <p class="eyebrow" id="servicesEyebrow"></p>
+          <h2 class="display-title section-title" id="servicesTitle"></h2>
+        </div>
+
+        <div class="services-list" id="servicesList"></div>
+      </div>
+    </section>
+
+    <!-- Contact / Footer Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <p class="eyebrow" id="contactEyebrow"></p>
+        <h2 class="display-title contact-title" id="contactTitle"></h2>
+
+        <div class="contact-cards" id="contactCards"></div>
+
+        <footer class="site-footer">
+          <p class="footer-wordmark" id="footerWordmark"></p>
+          <p class="footer-meta">&copy; <span id="currentYear"></span> — All rights reserved.</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Video Lightbox Modal -->
+  <div
+    class="modal-overlay"
+    id="videoModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modalTitle"
+    hidden
+  >
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p class="micro-label modal-eyebrow" id="modalCategory"></p>
+          <h3 class="modal-title" id="modalTitle"></h3>
+        </div>
+        <button class="modal-close" id="modalClose" aria-label="Close video player">
+          &times;
+        </button>
+      </div>
+      <div class="modal-body" id="modalPlayerContainer"></div>
+    </div>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
